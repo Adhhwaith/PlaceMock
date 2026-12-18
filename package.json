@@ -1,0 +1,16 @@
+{
+  "name": "smart-placement-mock-system",
+  "version": "1.0.0",
+  "description": "Smart Placement Training & Mock Interview System",
+  "scripts": {
+    "dev": "node start.js",
+    "start": "node start.js",
+    "server": "npm --prefix server run dev",
+    "backend": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "frontend": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "db:test": "npm --prefix server run db:test",
+    "db:check": "npm --prefix server run db:test"
+  }
+}
